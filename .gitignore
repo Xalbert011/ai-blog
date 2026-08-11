@@ -1,0 +1,9 @@
+# 環境變數 / 秘密
+.env
+.env.local
+
+# Claude Code 本機設定
+.claude/
+
+# Graphify 產生的知識圖譜（本機建，不進版控）
+graphify-out/
